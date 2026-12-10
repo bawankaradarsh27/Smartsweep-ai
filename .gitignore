@@ -1,0 +1,9 @@
+.env
+backend/.env
+backend/.venv/
+backend/workspace_uploads/
+backend/workspace_thumbs/
+backend/workspace_state.json
+backend/**/__pycache__/
+frontend/node_modules/
+frontend/dist/
